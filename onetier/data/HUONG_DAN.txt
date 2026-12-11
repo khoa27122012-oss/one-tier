@@ -1,0 +1,35 @@
+============================================================
+HƯỚNG DẪN ĐIỀN DỮ LIỆU ONETIER
+============================================================
+
+1. Mỗi file tương ứng một tier:
+   HT1.json  LT1.json  HT2.json  LT2.json  HT3.json
+   LT3.json  HT4.json  LT4.json  HT5.json  LT5.json
+
+2. Nội dung file (JSON array). Ví dụ HT1.json:
+
+[
+  {
+    "username": "yowx",
+    "points": 42,
+    "modes": ["vanilla", "uhc", "sword"]
+  },
+  {
+    "username": "NotChillx",
+    "points": 38,
+    "modes": ["vanilla"]
+  }
+]
+
+3. SKIN:
+   - Đặt ảnh PNG vào thư mục:  img/skins/
+   - Tên file = đúng username (ví dụ: yowx.png)
+   - Nếu không có file skin, website dùng skin từ mc-heads.net
+
+4. modes: danh sách game mode người chơi có tier này
+   Giá trị hợp lệ: vanilla, uhc, mace, pot, netherpot, sword, axe, smp
+
+5. Sau khi sửa file → F5 (refresh) trang web để cập nhật.
+
+6. Xóa object có username rỗng. Chỉ giữ người chơi thật.
+============================================================
